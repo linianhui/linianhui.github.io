@@ -1,0 +1,58 @@
+body {
+  margin-left: 0 !important;
+}
+
+.stats-date {
+  display: none;
+}
+
+.main {
+  margin: 24px 16px 64px;
+  padding: 0;
+}
+
+.header-nav-item {
+  margin-left: 14px;
+}
+
+.article {
+  padding: 0;
+  box-shadow: unset;
+}
+
+.article-copyright {
+  left: unset;
+}
+
+.article-meta {
+  margin-top: 20px;
+}
+
+.article-content {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.toc {
+  top: unset;
+  left: 0;
+  bottom: 64px;
+  border-radius: 0 12px 0 0;
+}
+
+.toolbar {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 0;
+  box-shadow: none;
+  border-top: 1px solid var(--line);
+  background-color: rgba(255, 255, 255, 0.94);
+}
+
+.toolbar a {
+  display: inline-block;
+  margin: 12px 20px;
+}
